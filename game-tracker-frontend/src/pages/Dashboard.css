@@ -1,0 +1,89 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.dashboard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;   /* spacing between those sections */
+  margin-top: 28px; /* space from charts above */
+}
+
+.chart-box {
+  margin-top: 15px;
+}
+
+.recommendation-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.recommendation-item img {
+  width: 80px;
+  border-radius: 6px;
+}
+
+.stat-card span {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.stat-card strong {
+  font-size: 22px;
+}
+
+/* ===== DASHBOARD TABLE ===== */
+
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+.card th,
+.card td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+}
+
+.card th {
+  color: #93c5fd;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.card td {
+  color: #e5e7eb;
+  font-size: 15px;
+}
+
+.card tbody tr:hover {
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.table-game-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.table-game-cover {
+  width: 38px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #020617;
+}
+
+.placeholder-cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
